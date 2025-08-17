@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <header style="display: flex; justify-content: space-between; align-items: center;">
+            <h1 style="margin: 0;">Task Manager</h1>
+            <button id="dark-mode-toggle" aria-label="Toggle dark mode" type="button">🌙</button>
+        </header>
+        <form id="task-form" aria-label="Add a new task">
+            <label for="task-input">New Task:</label>
+            <input type="text" id="task-input" name="task" required aria-required="true" placeholder="Enter your task...">
+            <button type="submit">Add Task</button>
+        </form>
+        <nav aria-label="Task filters" class="filter-nav">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+            <button type="button" class="filter-btn" data-filter="pending">Pending</button>
+        </nav>
+        <ul id="task-list" aria-live="polite"></ul>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
